@@ -1,3 +1,17 @@
+<div align="center">
+
+<img src="docs/banner.png" alt="做饭指南 App（Cook Guide）" width="100%" />
+
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="badge" />
+<img src="https://img.shields.io/badge/198%20files-0ea5e9?style=for-the-badge&logo=files&logoColor=white" alt="badge" />
+<img src="https://img.shields.io/badge/android-6366f1?style=for-the-badge" alt="badge" />
+<img src="https://img.shields.io/badge/chinese--food-6366f1?style=for-the-badge" alt="badge" />
+<img src="https://img.shields.io/badge/cooking-6366f1?style=for-the-badge" alt="badge" />
+
+</div>
+
+---
+
 # 做饭指南 App（Cook Guide）
 
 一个完全离线的安卓菜谱应用，数据来自开源项目 [HowToCook（程序员做饭指南）](https://github.com/Anduin2017/HowToCook)。
